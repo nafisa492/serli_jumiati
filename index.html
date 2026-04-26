@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Serli</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e8dcd5, #f5f1ed);
+            color: #4a4a4a;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fffaf7;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        .fade-in.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .header {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .header img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid #d6b8a5;
+            object-fit: cover;
+        }
+        .header-text h1 {
+            margin: 0;
+            color: #7a5c4d;
+        }
+        .header-text p {
+            margin: 3px 0;
+            color: #a08374;
+        }
+        .tagline {
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 8px;
+            margin-right: 8px;
+            padding: 8px 16px;
+            background: #b08968;
+            color: white;
+            border-radius: 15px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+            background: #8e6c51;
+        }
+
+        .section {
+            margin-top: 20px;
+        }
+        .section h2 {
+            color: #7a5c4d;
+            font-size: 18px;
+            border-left: 4px solid #b08968;
+            padding-left: 10px;
+        }
+        .card {
+            background: #f4ebe6;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 14px;
+            transition: 0.3s;
+            line-height: 1.6;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .tag {
+            background: #b08968;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 10px;
+            margin: 3px;
+            display: inline-block;
+            font-size: 12px;
+        }
+
+        .wa-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366; /* Hijau WA */
+            color: white;
+            border-radius: 50px;
+            padding: 12px 18px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        @media(max-width:700px){
+            .grid { grid-template-columns: 1fr; }
+            .header { text-align: center; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header fade-in">
+        <img src="foto serli.jpeg" alt="Foto Serli"> 
+        <div class="header-text">
+            <h1>Serli Jumianti</h1>
+            <p>Mahasiswa D3 Komputerisasi Akuntansi</p>
+            <p class="tagline">"Menggabungkan kreativitas dan ketelitian dalam setiap pekerjaan"</p>
+            <a href="https://wa.me/6285795075292" class="btn">Open Freelance</a>
+            <a href="#kontak" class="btn">Hubungi Saya</a>
+        </div>
+    </div>
+
+    <div class="section fade-in">
+        <h2>Tentang Saya</h2>
+        <div class="card">
+            Mahasiswa D3 Komputerisasi Akuntansi dengan minat pada bidang digital dan manajemen data. 
+            Berpengalaman dalam desain, administrasi, dan pengelolaan media sosial.
+        </div>
+    </div>
+
+    <div class="grid fade-in">
+        <div class="section">
+            <h2>Pendidikan</h2>
+            <div class="card">
+                <b>SMK Negeri 3 Kota Sukabumi</b><br>
+                Tata Busana (2019–2023)<br><br>
+                <b>D3 Komputerisasi Akuntansi</b><br>
+                2025–Sekarang
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Pengalaman</h2>
+            <div class="card">
+                <b>BEM Kastrad</b><br>
+                Desain & Admin (2025)
+            </div>
+        </div>
+    </div>
+
+    <div class="section fade-in">
+        <h2>Skill & Tools</h2>
+        <div class="card">
+            <span class="tag">Excel (Mahir)</span>
+            <span class="tag">HTML & CSS</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Menjahit</span>
+            <span class="tag">VS Code</span>
+        </div>
+    </div>
+
+    <div class="section fade-in" id="kontak">
+        <h2>Kontak</h2>
+        <div class="card">
+            <i class="fa-solid fa-envelope"></i> sherli.junianti@gmail.com<br>
+            <i class="fa-brands fa-instagram"></i> _srly6<br>
+            <i class="fa-solid fa-phone"></i> 085795075292
+        </div>
+    </div>
+</div>
+
+<a href="https://wa.me/6285795075292" class="wa-float">
+    <i class="fa-brands fa-whatsapp"></i> Chat Saya
+</a>
+
+<script>
+    const els = document.querySelectorAll('.fade-in');
+    const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+            if(e.isIntersecting){ e.target.classList.add('show'); }
+        });
+    }, { threshold: 0.1 });
+    els.forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>
